@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
-  "latest": "2026-11-16",
-  "count": 17,
+  "latest": "2026-11-23",
+  "count": 18,
   "snapshots": [
     {
       "week_start": "2026-07-27",
@@ -121,6 +121,13 @@
       "categories": 12,
       "brands": 120,
       "generated_at": "2026-11-16T14:27:05.981Z"
+    },
+    {
+      "week_start": "2026-11-23",
+      "path": "snapshots/2026-11-23.json",
+      "categories": 12,
+      "brands": 120,
+      "generated_at": "2026-11-23T14:13:51.524Z"
     }
   ]
 }
