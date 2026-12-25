@@ -180,7 +180,7 @@ async function build() {
       schema_version: SCHEMA_VERSION,
       week_start: index.weekStart,
       generated_at: new Date().toISOString(),
-      methodology_version: 1,
+      methodology_version: 2,
       methodology_url: "https://cloro.dev/ai-visibility/methodology/",
       canonical_url: "https://cloro.dev/ai-visibility/",
       repository_url:
